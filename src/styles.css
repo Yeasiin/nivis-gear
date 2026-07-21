@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "lores12ot-regular";
+    src: url("./assets/fonts/LoRes12OT-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "neueMontreal-medium";
+    src: url("./assets/fonts/NeueMontreal-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "neueMontreal-regular";
+    src: url("./assets/fonts/NeueMontreal-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-lores12ot-regular: "lores12ot-regular", sans-serif;
+    --font-neueMontreal-medium: "neueMontreal-medium", sans-serif;
+    --font-neueMontreal-regular: "neueMontreal-regular", sans-serif;
+}
+
+body {
+    font-family: var(--font-neueMontreal-regular);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-neueMontreal-medium);
+}
+
+.ico-scroll-down {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.00011 3.49987L8.00011 10.6999M8.00011 10.6999L4.18175 6.88151M8.00011 10.6999L11.8052 6.89495M3.5 12.5L12.5 12.5" stroke="%23DDFF34"/></svg>');
+}
+
+.ico-download {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.00045 3.75736V12.2426M8.00045 12.2426L3.75781 8M8.00045 12.2426L12.2431 8" stroke="%230D0B14"/></svg>');
+}
+
+.ico-elevate {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5.52464 5.52509L10.4744 10.4748M9.06017 4.81798L11.1815 6.9393M4.81753 9.06062L6.93885 11.1819" stroke="%23BDBEC0"/></svg>')
+}
+
+.ico-world {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.79922 8.00005C2.79922 10.8719 5.12734 13.2 7.99922 13.2M2.79922 8.00005C2.79922 5.12817 5.12734 2.80005 7.99922 2.80005M2.79922 8.00005H13.1992M7.99922 13.2C10.8711 13.2 13.1992 10.8719 13.1992 8.00005M7.99922 13.2C6.69855 11.7761 5.95939 9.92819 5.91922 8.00005C5.95939 6.07191 6.69855 4.22399 7.99922 2.80005M7.99922 13.2C9.29988 11.7761 10.0391 9.92819 10.0792 8.00005C10.0391 6.07191 9.29988 4.22399 7.99922 2.80005M13.1992 8.00005C13.1992 5.12817 10.8711 2.80005 7.99922 2.80005" stroke="%23BDBEC0" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+}
+
+.logo-leading {
+    background-image: url('data:image/svg+xml,<svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16.5" cy="16.5" r="16.5" fill="%23BFEE16"/><path d="M7.5 15.4724C7.5 15.4724 9.45231 17.4342 10.6015 18.5873V7.5C15.5053 12.8295 25.5 24 25.5 24H20.7923L13.8692 16.2753V24H10.5462L7.5 20.5889V15.4724Z" fill="%23100F0F"/></svg>');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.product-sm-logo {
+    background-image: url('data:image/svg+xml,<svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 7.7981C1 7.7981 2.51846 9.22485 3.41231 10.0635V2C7.22635 5.87597 15 14 15 14H11.3385L5.95385 8.38205V14H3.36923L1 11.5192V7.7981Z" stroke="%237C7C7C"/></svg>');
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: inline-block;
+    width: .875rem;
+    height: .75rem;
+}
+
+.btn-arrow-right {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 11L11 5M11 5L11 11M11 5L5 5" stroke="white"/></svg>');
+    height: 1.3rem;
+    width: 1.3rem;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+}
+
+#hero-video {
+    opacity: 0;
+}
+
+#bg1,
+#bg2 {
+    transition: opacity 0.6s ease;
+}
+
+
+
+/* [data-bg] {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+} */
+
+
+.cards {
+    position: relative;
+}
+
+.cards-sticky {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.card-showcase {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-showcase > div {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cards-bg-container {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.card-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+}

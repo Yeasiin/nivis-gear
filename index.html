@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/styles.css" />
+  <title>Nivis Gear</title>
+</head>
+
+<body>
+  <div class="h-screen flex items-center justify-center bg-black">
+
+    <video id="hero-video" autoplay muted loop
+      class="object-cover transition-opacity duration-1000 ease-in-out .absolute top-0 left-0 w-full h-full">
+      <source src="https://www.nivisgear.com/cdn/shop/t/8/assets/hero-index-video-desktop_01_11_2024.mp4"
+        type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+
+    <header id="header" class="absolute top-0 left-15 right-15">
+      <nav class="flex items-center justify-between mt-10">
+        <div class="">
+          <img src="https://www.nivisgear.com/cdn/shop/t/8/assets/nivis-header-logo1.svg" alt="Nivis Gear Logo"
+            class="h-14" />
+        </div>
+        <ul class="flex flex-row gap-1 p-1.5 bg-[#201f1d99] backdrop-blur-lg rounded-md">
+          <li>
+            <a href="#"
+              class="bg-white text-[#0d0b14] flex flex-row items-center gap-2 font-lores12ot-regular px-5 py-4 rounded-sm">
+              <span class="inline-block ">
+                CART
+              </span>
+              <span class="inline-block">00</span>
+            </a>
+          </li>
+          <li>
+            <a href="#"
+              class="bg-[#bfee16] text-[#0d0b14] flex flex-row items-center gap-2 font-lores12ot-regular px-5 py-4 rounded-sm">
+              <span>
+                SHOP
+              </span>
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="2" height="2" fill="#0D0B14"></rect>
+                <rect y="4" width="2" height="2" fill="#0D0B14"></rect>
+                <rect y="8" width="2" height="2" fill="#0D0B14"></rect>
+                <rect x="4" width="2" height="2" fill="#0D0B14"></rect>
+                <rect x="4" y="4" width="2" height="2" fill="#0D0B14"></rect>
+                <rect x="4" y="8" width="2" height="2" fill="#0D0B14"></rect>
+                <rect x="8" width="2" height="2" fill="#0D0B14"></rect>
+                <rect x="8" y="4" width="2" height="2" fill="#0D0B14"></rect>
+                <rect x="8" y="8" width="2" height="2" fill="#0D0B14"></rect>
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+      </nav>
+    </header>
+
+    <div id="materials-section"
+      class="absolute bottom-10 left-1/2 transform -translate-x-1/2 w-186 p-3 rounded-md bg-[#201f1db3] backdrop-blur-sm ">
+      <div class="flex flex-row justify-between border-b border-[#7c7c7c66] pb-3">
+        <div class="flex items-center flex-1">
+          <span class="ico-scroll-down inline-block w-4.5 h-4.5"></span>
+          <span class="uppercase font-lores12ot-regular text-sm text-[#bfee16]">Scroll to explore</span>
+        </div>
+        <div class="flex flex-row flex-1 justify-between">
+          <div class="flex items-center">
+            <span class="ico-elevate inline-block w-4.5 h-4.5"></span>
+            <span class="uppercase font-lores12ot-regular text-sm text-[#bdbec0]">
+              Elevate every descent
+            </span>
+          </div>
+
+          <div class="flex items-center">
+            <span class="uppercase font-lores12ot-regular text-sm text-[#bdbec0]">
+              Designed IN USA
+            </span>
+            <span class="ico-world inline-block w-4.5 h-4.5"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-28 flex flex-row items-end justify-between gap-10">
+        <div class="text-[65px] leading-13.75 text-white font-neueMontreal-medium">
+          Materials
+          <span class="logo-leading h-8 w-8 inline-block -translate-y-5.5 -translate-x-3"></span>
+          <br>
+          science meets
+          <br>
+          mother nature.
+        </div>
+        <a href=""
+          class="bg-[#bfee16] text-[#0d0b14] flex flex-col items-center font-lores12ot-regular p-2.5 rounded-sm leading-none text-sm w-40">
+          <span class="self-end -mb-3">
+            <span class="ico-download inline-block w-4.5 h-4.5">
+            </span>
+          </span>
+          <span class="self-start">
+            DISCOVER
+            <br>
+            OUR PRODUCTS
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="cards relative w-full">
+    <div class="cards-sticky">
+      <div class="card-showcase"
+        data-bg="https://www.nivisgear.com/cdn/shop/files/background_3200x1800_ProShell-V2.jpg">
+        <div class="bg-[#0D0B14]  w-7xl mx-auto rounded-md p-2 flex flex-row items-stretch gap-2 h-150">
+          <div class="flex-1 flex flex-col justify-between p-3">
+            <h3 class="flex-1 text-[55px] font-neueMontreal-medium text-white leading-12">Our most protective shell,
+              built
+              from
+              thousands of
+              runs.</h3>
+            <p class="border-t border-[#7c7c7c66] text-sm font-lores12ot-regular text-[#e7e7e7] uppercase"><span
+                class="product-sm-logo"></span> Protego Pro
+              Shell</p>
+          </div>
+          <div class="flex-2">
+            <img
+              src="https://www.nivisgear.com/cdn/shop/files/gallery3-proshell-main-desktop-ocean-blue.png?crop=center&height=1176&v=1758037670&width=1468"
+              class="w-full h-full object-cover rounded block" alt="">
+          </div>
+          <div class="flex-1 flex flex-col justify-between text-white p-3">
+            <div class="flex-1 min-h-24"></div>
+            <div class="border-t border-[#7c7c7c66] pt-2">
+              <h3 class="text-4xl mb-4 mt-4">Protego Pro Shell</h3>
+              <p class="text-[#bdbec0] mb-4">A suit of armor for the elements. Three layers of robust yet supple stretch
+                fabric
+                withstand every onslaught
+                the mountain throws your way. From scraping branches to howling powder, this breathable, waterproof, and
+                durable shell lives up to its name: Protego — it protects.</p>
+              <div class="flex justify-between items-center border-t border-[#7c7c7c66] pt-2">
+                <p class="text-lg">$550</p>
+                <p class="font-lores12ot-regular text-sm">IN STOCK</p>
+              </div>
+            </div>
+            <div class="flex gap-2 mt-6">
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 bg-white text-black flex-1 text-left rounded">Add
+                to
+                Cart</button>
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 text-white bg-[#2b2b2b] flex-1 text-left rounded relative">Learn
+                More
+                <span class="btn-arrow-right"></span>
+              </button>
+            </div>
+
+            <div class="flex flex-row items-center justify-between mt-3 border-t border-[#7c7c7c66] pt-2">
+              <div class="flex gap-2">
+                <input type="radio" checked name="color" id="red" class="peer/red hidden">
+                <label for="red" class="relative bg-red-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/red:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="blue" class="peer/blue hidden">
+                <label for="blue" class="relative bg-blue-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/blue:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="black" class="peer/black hidden">
+                <label for="black" class="relative bg-gray-800 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/black:after:opacity-100">
+                </label>
+              </div>
+              <div class="">
+                <p class="uppercase font-lores12ot-regular text-sm">
+                  <span class="text-[#7c7c7c]">
+                    Available in
+                  </span>
+                  3 colors
+                </p>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div class="card-showcase"
+        data-bg="https://www.nivisgear.com/cdn/shop/files/background_3200x1800_ProtegoSki-V2.jpg">
+        <div class="bg-[#0D0B14] w-7xl mx-auto rounded-md p-2 flex flex-row items-stretch gap-2 h-150">
+          <div class="flex-1 flex flex-col justify-between p-3">
+            <h3 class="flex-1 text-[55px] font-neueMontreal-medium text-white leading-12">The leading USA Assembled Ski
+              Jacket.</h3>
+            <p class="border-t border-[#7c7c7c66] text-sm font-lores12ot-regular text-[#e7e7e7] uppercase"><span
+                class="product-sm-logo"></span> Protego Ski Jacket
+            </p>
+          </div>
+          <div class="flex-2">
+            <img
+              src="https://www.nivisgear.com/cdn/shop/files/gallery3-ski-main-desktop-grey-black.png?crop=center&height=1176&v=1751427328&width=1468"
+              class="w-full h-full object-cover rounded block" alt="">
+          </div>
+          <div class="flex-1 flex flex-col justify-between text-white p-3">
+            <div class="flex-1 min-h-24"></div>
+            <div class="border-t border-[#7c7c7c66] pt-2">
+              <h3 class="text-4xl mb-4 mt-4">Protego Ski Jacket</h3>
+              <p class="text-[#bdbec0] mb-4">Meet the perfect lightweight and stretchy insulated ski jacket for cold
+                powder days. Our longest running product with a reputation for comfort and performance in the cold.
+                Assembled in the USA.</p>
+              <div class="flex justify-between items-center border-t border-[#7c7c7c66] pt-2">
+                <p class="text-lg">$400</p>
+                <p class="font-lores12ot-regular text-sm">IN STOCK</p>
+              </div>
+            </div>
+            <div class="flex gap-2 mt-6">
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 bg-white text-black flex-1 text-left rounded">Add
+                to
+                Cart</button>
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 text-white bg-[#2b2b2b] flex-1 text-left rounded relative">Learn
+                More
+                <span class="btn-arrow-right"></span>
+              </button>
+            </div>
+
+            <div class="flex flex-row items-center justify-between mt-3 border-t border-[#7c7c7c66] pt-2">
+              <div class="flex gap-2">
+                <input type="radio" checked name="color" id="red" class="peer/red hidden">
+                <label for="red" class="relative bg-red-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/red:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="blue" class="peer/blue hidden">
+                <label for="blue" class="relative bg-blue-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/blue:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="black" class="peer/black hidden">
+                <label for="black" class="relative bg-gray-800 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/black:after:opacity-100">
+                </label>
+              </div>
+              <div class="">
+                <p class="uppercase font-lores12ot-regular text-sm">
+                  <span class="text-[#7c7c7c]">
+                    Available in
+                  </span>
+                  3 colors
+                </p>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div class="card-showcase"
+        data-bg="https://www.nivisgear.com/cdn/shop/files/background_3200x1800_ProtegoShell-V2.jpg">
+        <div class="bg-[#0D0B14] w-7xl mx-auto rounded-md p-2 flex flex-row items-stretch gap-2 h-150">
+          <div class="flex-1 flex flex-col justify-between p-3">
+            <h3 class="flex-1 text-[55px] font-neueMontreal-medium text-white leading-12">Our original all-weather ski
+              shell, assembled in the USA.</h3>
+            <p class="border-t border-[#7c7c7c66] text-sm font-lores12ot-regular text-[#e7e7e7] uppercase"><span
+                class="product-sm-logo"></span> Protego Shell
+            </p>
+          </div>
+          <div class="flex-2">
+            <img
+              src="https://www.nivisgear.com/cdn/shop/files/gallery1-shell-main-desktop-rusty-slate.png?crop=center&height=1176&v=1750709509&width=1468"
+              class="w-full h-full object-cover rounded block" alt="">
+          </div>
+          <div class="flex-1 flex flex-col justify-between text-white p-3">
+            <div class="flex-1 min-h-24"></div>
+            <div class="border-t border-[#7c7c7c66] pt-2">
+              <h3 class="text-4xl mb-4 mt-4">Protego Shell
+              </h3>
+              <p class="text-[#bdbec0] mb-4">Our original shell jacket with 4-way stretch fabric, 20K waterproofing,
+                superior mobility, and a host of other features make this the best American assembled ski shell on the
+                market.
+              </p>
+              <div class="flex justify-between items-center border-t border-[#7c7c7c66] pt-2">
+                <p class="text-lg">$400</p>
+                <p class="font-lores12ot-regular text-sm">IN STOCK</p>
+              </div>
+            </div>
+            <div class="flex gap-2 mt-6">
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 bg-white text-black flex-1 text-left rounded">Add
+                to
+                Cart</button>
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 text-white bg-[#2b2b2b] flex-1 text-left rounded relative">Learn
+                More
+                <span class="btn-arrow-right"></span>
+              </button>
+            </div>
+
+            <div class="flex flex-row items-center justify-between mt-3 border-t border-[#7c7c7c66] pt-2">
+              <div class="flex gap-2">
+                <input type="radio" checked name="color" id="red" class="peer/red hidden">
+                <label for="red" class="relative bg-red-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/red:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="blue" class="peer/blue hidden">
+                <label for="blue" class="relative bg-blue-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/blue:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="black" class="peer/black hidden">
+                <label for="black" class="relative bg-gray-800 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/black:after:opacity-100">
+                </label>
+              </div>
+              <div class="">
+                <p class="uppercase font-lores12ot-regular text-sm">
+                  <span class="text-[#7c7c7c]">
+                    Available in
+                  </span>
+                  3 colors
+                </p>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div class="card-showcase" data-bg="https://www.nivisgear.com/cdn/shop/files/background_3200x1800_Tendo-V2.jpg">
+        <div class="bg-[#0D0B14]  w-7xl mx-auto rounded-md p-2 flex flex-row items-stretch gap-2 h-150">
+          <div class="flex-1 flex flex-col justify-between p-3">
+            <h3 class="flex-1 text-[55px] font-neueMontreal-medium text-white leading-12">Adventure anywhere.
+              .</h3>
+            <p class="border-t border-[#7c7c7c66] text-sm font-lores12ot-regular text-[#e7e7e7] uppercase"><span
+                class="product-sm-logo"></span> Tendo Jacket
+
+            </p>
+          </div>
+          <div class="flex-2">
+            <img
+              src="https://www.nivisgear.com/cdn/shop/files/gallery3-tendo-main-desktop-black.jpg?crop=center&height=1176&v=1757905679&width=1468"
+              class="w-full h-full object-cover rounded block" alt="">
+          </div>
+          <div class="flex-1 flex flex-col justify-between text-white p-3">
+            <div class="flex-1 min-h-24"></div>
+            <div class="border-t border-[#7c7c7c66] pt-2">
+              <h3 class="text-4xl mb-4 mt-4"> Tendo Jacket
+
+              </h3>
+              <p class="text-[#bdbec0] mb-4">Our bestselling high performance quilted jacket with waterproof and durable
+                stretch material for ski and grocery runs alike. One jacket, 100 uses.
+              </p>
+              <div class="flex justify-between items-center border-t border-[#7c7c7c66] pt-2">
+                <p class="text-lg">$300</p>
+                <p class="font-lores12ot-regular text-sm">IN STOCK</p>
+              </div>
+            </div>
+            <div class="flex gap-2 mt-6">
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 bg-white text-black flex-1 text-left rounded">Add
+                to
+                Cart</button>
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 text-white bg-[#2b2b2b] flex-1 text-left rounded relative">Learn
+                More
+                <span class="btn-arrow-right"></span>
+              </button>
+            </div>
+
+            <div class="flex flex-row items-center justify-between mt-3 border-t border-[#7c7c7c66] pt-2">
+              <div class="flex gap-2">
+                <input type="radio" checked name="color" id="red" class="peer/red hidden">
+                <label for="red" class="relative bg-red-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/red:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="blue" class="peer/blue hidden">
+                <label for="blue" class="relative bg-blue-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/blue:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="black" class="peer/black hidden">
+                <label for="black" class="relative bg-gray-800 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/black:after:opacity-100">
+                </label>
+              </div>
+              <div class="">
+                <p class="uppercase font-lores12ot-regular text-sm">
+                  <span class="text-[#7c7c7c]">
+                    Available in
+                  </span>
+                  3 colors
+                </p>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div class="card-showcase" data-bg="https://www.nivisgear.com/cdn/shop/files/background_3200x1800_Puffy-V2.jpg">
+        <div class="bg-[#0D0B14]  w-7xl mx-auto rounded-md p-2 flex flex-row items-stretch gap-2 h-150">
+          <div class="flex-1 flex flex-col justify-between p-3">
+            <h3 class="flex-1 text-[55px] font-neueMontreal-medium text-white leading-12">Your go-to for getting out and
+              going.</h3>
+            <p class="border-t border-[#7c7c7c66] text-sm font-lores12ot-regular text-[#e7e7e7] uppercase"><span
+                class="product-sm-logo"></span> Everyday Puffy
+
+
+            </p>
+          </div>
+          <div class="flex-2">
+            <img
+              src="https://www.nivisgear.com/cdn/shop/files/gallery3-puffy-main-desktop-stratus-silver.png?crop=center&height=1176&v=1758037542&width=1468"
+              class="w-full h-full object-cover rounded block" alt="">
+          </div>
+          <div class="flex-1 flex flex-col justify-between text-white p-3">
+            <div class="flex-1 min-h-24"></div>
+            <div class="border-t border-[#7c7c7c66] pt-2">
+              <h3 class="text-4xl mb-4 mt-4"> Everyday Puffy
+
+
+
+              </h3>
+              <p class="text-[#bdbec0] mb-4">Premium recycled ripstop nylon insulates as a dependable layer for everyday
+                use. Assembled in the USA with attention to detail.
+
+
+              </p>
+              <div class="flex justify-between items-center border-t border-[#7c7c7c66] pt-2">
+                <p class="text-lg">$185</p>
+                <p class="font-lores12ot-regular text-sm">IN STOCK</p>
+              </div>
+            </div>
+            <div class="flex gap-2 mt-6">
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 bg-white text-black flex-1 text-left rounded">Add
+                to
+                Cart</button>
+              <button
+                class="uppercase font-lores12ot-regular text-sm pt-6.5 pb-2.5 px-3 text-white bg-[#2b2b2b] flex-1 text-left rounded relative">Learn
+                More
+                <span class="btn-arrow-right"></span>
+              </button>
+            </div>
+
+            <div class="flex flex-row items-center justify-between mt-3 border-t border-[#7c7c7c66] pt-2">
+              <div class="flex gap-2">
+                <input type="radio" checked name="color" id="red" class="peer/red hidden">
+                <label for="red" class="relative bg-red-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/red:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="blue" class="peer/blue hidden">
+                <label for="blue" class="relative bg-blue-600 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/blue:after:opacity-100">
+                </label>
+
+                <input type="radio" name="color" id="black" class="peer/black hidden">
+                <label for="black" class="relative bg-gray-800 h-3.5 w-3.5 rounded-full cursor-pointer
+           after:absolute after:top-1/2 after:left-1/2
+           after:h-1.5 after:w-1.5 after:-translate-x-1/2 after:-translate-y-1/2
+           after:rounded-full after:bg-white after:opacity-0
+           peer-checked/black:after:opacity-100">
+                </label>
+              </div>
+              <div class="">
+                <p class="uppercase font-lores12ot-regular text-sm">
+                  <span class="text-[#7c7c7c]">
+                    Available in
+                  </span>
+                  3 colors
+                </p>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="h-screen"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
