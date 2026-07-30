@@ -32,6 +32,7 @@
 
 body {
     font-family: var(--font-neueMontreal-regular);
+    background-color: #0D0B14;
 }
 
 h1,
@@ -49,6 +50,10 @@ h6 {
 
 .ico-download {
     background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.00045 3.75736V12.2426M8.00045 12.2426L3.75781 8M8.00045 12.2426L12.2431 8" stroke="%230D0B14"/></svg>');
+}
+
+.ico-arrow-right {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 11L11 5M11 5L11 11M11 5L5 5" stroke="black"/></svg>');
 }
 
 .ico-elevate {
@@ -80,10 +85,13 @@ h6 {
     width: 1.3rem;
     background-position: center;
     background-repeat: no-repeat;
-
     position: absolute;
     top: 0.5rem;
     right: 0.5rem;
+}
+
+.btn-arrow-right.black {
+    background-image: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 11L11 5M11 5L11 11M11 5L5 5" stroke="black"/></svg>');
 }
 
 #hero-video {
@@ -123,7 +131,7 @@ h6 {
     justify-content: center;
 }
 
-.card-showcase > div {
+.card-showcase>div {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 

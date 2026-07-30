@@ -44,8 +44,41 @@ function init() {
 
 document.addEventListener("DOMContentLoaded", () => {
     gsap.registerPlugin(ScrollTrigger);
-    init();
-    initCards();
+    // init();
+    // initCards();
+    gsap.to(".delivery-info-content", {
+        scrollTrigger: {
+            trigger: ".delivery-info",
+            start: "top bottom",
+            end: "bottom top",
+            scrub: 1,
+        },
+        y: -150,
+    });
+    gsap.to(".delivery-info-img", {
+        scrollTrigger: {
+            trigger: ".delivery-info",
+            start: "top center",
+            end: "bottom top",
+            scrub: 1,
+        },
+        scale: 1.14,
+    });
+
+
+    gsap.timeline({
+        scrollTrigger: {
+            trigger: ".newsletter",
+            start: "top center",
+            toggleActions: "play none none reverse",
+        }
+    }).set('.newsletter-content', { y: 500 }).to(".newsletter-content", {
+        y: 0,
+        duration: 1,
+    })
+
+
+
 });
 
 function initCards() {
@@ -97,7 +130,7 @@ function initCards() {
         });
     });
 
-    const tll = gsap.timeline({
+    const productTl = gsap.timeline({
         scrollTrigger: {
             trigger: ".cards",
             start: "top top",
@@ -112,10 +145,10 @@ function initCards() {
         const currentCard = cards[i];
         const timeLabel = `step-${i}`;
 
-        tll.addLabel(timeLabel);
+        productTl.addLabel(timeLabel);
 
         // Current front card moves out and lifts slightly.
-        tll.to(currentCard, {
+        productTl.to(currentCard, {
             yPercent: -100,
             scale: 1 + (scaleStep * -1),
             duration: 1,
@@ -128,7 +161,7 @@ function initCards() {
             const oldDepth = j - i;
             const newDepth = Math.max(0, oldDepth - 1);
 
-            tll.to(behindCard, {
+            productTl.to(behindCard, {
                 y: newDepth * offsetY,
                 scale: 1 - newDepth * scaleStep,
                 duration: 1,
@@ -138,8 +171,8 @@ function initCards() {
 
         // Crossfade background to the next card's image
         if (bgs.length > i + 1) {
-            tll.to(bgs[i], { opacity: 0, duration: 1, ease: "none" }, timeLabel);
-            tll.to(bgs[i + 1], { opacity: 1, duration: 1, ease: "none" }, timeLabel);
+            productTl.to(bgs[i], { opacity: 0, duration: 1, ease: "none" }, timeLabel);
+            productTl.to(bgs[i + 1], { opacity: 1, duration: 1, ease: "none" }, timeLabel);
         }
     }
 }
